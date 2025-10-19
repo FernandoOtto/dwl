@@ -1,6 +1,6 @@
 [Desktop Entry]
 Name=Dwl
 Comment=dwm for Wayland
-Exec=dbus-run-session dwl
+Exec=dbus-run-session dwl -s "waybar"
 Type=Application
-DesktopNames=dwl;wlroots
+DesktopNames=dwl;wlroots;sway
