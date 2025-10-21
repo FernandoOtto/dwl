@@ -162,6 +162,7 @@ static const char *bright_down[] = { "brightnessctl", "set", "1%-", "-n", NULL }
 
 // Utils
 static const char *toggleBar[] = { "pkill", "-SIGUSR1", "waybar", NULL };
+static const char *screenShot[] = { "sh", "-c", "$HOME/.local/bin/screenshot.sh", NULL };
 
 static const Key keys[] = {
 	/* Note that Shift changes certain key codes: c -> C, 2 -> at, etc. */
@@ -171,6 +172,7 @@ static const Key keys[] = {
   { MODKEY,                    XKB_KEY_w,          spawn,          {.v = browserCmd} },
 	{ MODKEY,                    XKB_KEY_e,          spawn,          {.v = fileManagerCmd} },
 	{ MODKEY,                    XKB_KEY_b,          spawn,          {.v = toggleBar} },
+	{ 0,                         XKB_KEY_Print,      spawn,          {.v = screenShot} },
 	{ MODKEY,                    XKB_KEY_j,          focusstack,     {.i = +1} },
 	{ MODKEY,                    XKB_KEY_k,          focusstack,     {.i = -1} },
     { MODKEY|WLR_MODIFIER_SHIFT, XKB_KEY_J,          rotate_clients, {.i = +1} },
